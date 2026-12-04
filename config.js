@@ -30,7 +30,7 @@ const CORPORATIONS = Object.freeze({
       'Soldado PM',
     ],
     units: [
-      { label: '41° BPM', roleId: '1577187440416792657' },
+      { label: '18° BPM', roleId: '1577187440416792657' },
       { label: 'SEG PRESENTE', roleId: '1578112103535878236' },
       { label: 'BOPE', roleId: '1577187440467382366' },
       { label: 'BPCHQ', roleId: '1577187440416792658' },
@@ -80,7 +80,7 @@ const CORPORATIONS = Object.freeze({
       'Soldado BM',
     ],
     units: [
-      { label: '1° GBM', roleId: '1578114660891230268' },
+      { label: '24° GBM', roleId: '1578114660891230268' },
     ],
     nicknameMode: 'rank',
   },
