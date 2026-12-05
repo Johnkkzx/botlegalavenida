@@ -37,6 +37,7 @@ const CORPORATIONS = Object.freeze({
       { label: 'BTM', roleId: '1578108163645775942' },
       { label: 'GAM', roleId: '1578109718340305027' },
       { label: 'RECOM', roleId: '1577187440416792659' },
+      { label: 'CPP', roleId: '1577187440416792659' },
     ],
     nicknameMode: 'rank',
   },
